@@ -1,4 +1,4 @@
-#Desktop Locking
+# Desktop Locking
 A lightweight windows-desktop-locking application.
 
 Current hardcoded password: iop
